@@ -1,5 +1,13 @@
 # varhyme
 
+## 0.5.2
+
+### Patch Changes
+
+- e0fc156: refactor(design-system): :recycle: rename color-error to color-danger
+
+  - Renamed `color-error` and `color-error-foreground` to `color-danger` and `color-danger-foreground`
+
 ## 0.5.1
 
 ### Patch Changes
