@@ -28,22 +28,22 @@ yarn add varhyme
 ```
 project/
 ├── lib/
-│   └── varhyme.ts          # varhyme instance with twMerge
+│   └── varhyme.ts          # varhyme instance with cn
 └── components/
     └── button.tsx          # button component + styles
 ```
 
 ```bash
-pnpm add varhyme tailwind-merge
+pnpm add varhyme cn
 ```
 
 ```ts
 // lib/varhyme.ts
-import { twMerge } from "tailwind-merge";
+import { cn } from "cn";
 import { create } from "varhyme";
 
 export const { createStyles, createTokens } = create({
-  mergeClasses: twMerge,
+  mergeClasses: cn,
 });
 ```
 
@@ -263,11 +263,11 @@ Create a preconfigured instance so `createStyles` and `createTokens` share defau
 **Examples**
 
 ```ts
-import { twMerge } from "tailwind-merge";
+import { cn } from "cn";
 import { create } from "varhyme";
 
 export const { createStyles, createTokens } = create({
-  mergeClasses: twMerge,
+  mergeClasses: cn,
 });
 ```
 
