@@ -68,16 +68,16 @@ export type TypographySystem = {
 
 export const TypographyTokens: Tokens<TypographySystem> = /* @__PURE__ */ createTokens({
   "font-sans":
-    'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"',
-  "font-sans--font-feature-settings": "normal",
-  "font-sans--font-variation-settings": "normal",
+    '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"',
+  "font-sans--font-feature-settings": "initial",
+  "font-sans--font-variation-settings": "initial",
   "font-serif": 'ui-serif, Georgia, Cambria, "Times New Roman", Times, serif',
-  "font-serif--font-feature-settings": "normal",
-  "font-serif--font-variation-settings": "normal",
+  "font-serif--font-feature-settings": "initial",
+  "font-serif--font-variation-settings": "initial",
   "font-mono":
     'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace',
-  "font-mono--font-feature-settings": "normal",
-  "font-mono--font-variation-settings": "normal",
+  "font-mono--font-feature-settings": "initial",
+  "font-mono--font-variation-settings": "initial",
 
   "font-weight-thin": "100",
   "font-weight-extralight": "200",

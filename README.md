@@ -1229,15 +1229,15 @@ Typography fonts and scales.
 
 ```ts
 type TypographySystem = {
-  "font-sans": string; //                             ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
-  "font-sans--font-feature-settings": string; //      normal
-  "font-sans--font-variation-settings": string; //    normal
+  "font-sans": string; //                             -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
+  "font-sans--font-feature-settings": string; //      initial
+  "font-sans--font-variation-settings": string; //    initial
   "font-serif": string; //                            ui-serif, Georgia, Cambria, "Times New Roman", Times, serif
-  "font-serif--font-feature-settings": string; //     normal
-  "font-serif--font-variation-settings": string; //   normal
+  "font-serif--font-feature-settings": string; //     initial
+  "font-serif--font-variation-settings": string; //   initial
   "font-mono": string; //                             ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace
-  "font-mono--font-feature-settings": string; //      normal
-  "font-mono--font-variation-settings": string; //    normal
+  "font-mono--font-feature-settings": string; //      initial
+  "font-mono--font-variation-settings": string; //    initial
 
   "font-weight-thin": string; //                      100
   "font-weight-extralight": string; //                200
