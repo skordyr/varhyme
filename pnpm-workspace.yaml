@@ -1,2 +1,8 @@
 packages:
   - "."
+versioning:
+  changelog:
+    storage: repository
+permissions:
+  tsdown:
+    skills: false

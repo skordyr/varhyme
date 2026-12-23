@@ -39,11 +39,10 @@
     "prepublishOnly": "pnpm build"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "oxfmt": "^0.71.0",
-    "oxlint": "^1.86.0",
-    "tsdown": "^0.23.0",
-    "typescript": "^7.0.2"
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "tsdown": "^0.23.11",
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@12.8.1"
+  "packageManager": "pnpm@12.30.1"
 }
